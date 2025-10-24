@@ -1,0 +1,6 @@
+streamlit
+sentence-transformers
+nltk
+python-docx
+PyPDF2
+scikit-learn

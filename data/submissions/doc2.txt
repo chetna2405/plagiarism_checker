@@ -1,0 +1,2 @@
+Machine Learning is a subset of AI that focuses on training algorithms
+to learn patterns from data and make predictions.
