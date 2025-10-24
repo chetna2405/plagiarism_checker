@@ -1,2 +1,0 @@
-Natural Language Processing allows computers to understand human language
-and perform tasks like translation and sentiment analysis.
